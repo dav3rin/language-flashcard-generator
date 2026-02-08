@@ -1,0 +1,384 @@
+ukuvakashela isiguli,to visit a patient
+ukubuza isiguli,to ask the patient
+ukuhlola isiguli,to examine the patient
+ukwelapha isiguli,to treat the patient
+isifo sohlaza,cancer
+isifo sikashukela,diabetes
+isifo senhliziyo,heart disease
+isifo sezinso,kidney disease
+isifo sebele,breast disease
+isifo sesifuba,chest disease/tuberculosis
+isifo segazi,blood disease
+isifo somzimba,body disease
+isifo somqondo,mental illness
+ukuqhubeka negazi,to have high blood pressure
+umfutho wegazi,blood pressure
+umfutho wegazi ophezulu,high blood pressure
+umfutho wegazi ophansi,low blood pressure
+ukuhlola umfutho wegazi,to check blood pressure
+igazi,blood
+ukuphuma kwegazi,bleeding
+ukukhupha igazi,to bleed
+ukuphuma igazi empumulweni,to have nosebleed
+impumulo,nose
+izimpumulo,nostrils
+ukuphefumula nzima,to breathe heavily
+ukuphefumula kalula,to breathe easily
+ukuphefumula kanzima,to have difficulty breathing
+ukuqina ukuphefumula,to have breathing problems
+ukukhwehlela,to cough
+ukukhohlela,to cough
+ukukhwehlela kakhulu,to cough a lot
+ukukhwehlela negazi,to cough up blood
+ukucacha,to vomit
+ukuphalaza,to vomit
+ukuzwa sengathi uzophalaza,to feel nauseous
+isinqandu,nausea
+ukuba nesinqandu,to have nausea
+ukuba nekhanda,to have a headache
+ukubuhlungu ikhanda,head is painful
+ukubuhlungu,to be painful/to hurt
+ubuhlungu obukhulu,severe pain
+ubuhlungu obuncane,mild pain
+ubuhlungu obumandla,intense pain
+ubuhlungu obugudlayo,stabbing pain
+ubuhlungu obushayayo,throbbing pain
+ubuhlungu obugqamile,sharp pain
+ubuhlungu obuthotjhayo,dull pain
+lapho kubuhlungu khona,where it hurts
+ukuzwa ubuhlungu,to feel pain
+ukubulala ubuhlungu,to kill pain/to relieve pain
+ukuba nesihlabo,to have diarrhea
+ukuya kaningi ekhaya langasese,to go to toilet frequently
+ukuchama,to urinate
+ukunya,to defecate
+umchamo,urine
+umswane,feces/stool
+ukuphuma kwegazi emchamweni,blood in urine
+ukuphuma kwegazi emswaneni,blood in stool
+ukugaxa,to have constipation
+ukungakwazi ukunya,to not be able to defecate
+ukushisa komzimba,body temperature
+umzimba ushisa,body is hot
+ukuba nefiva,to have a fever
+ifiva,fever
+ifiva ephezulu,high fever
+ukuqhuqa ngebandа,to shiver with cold
+ukudinwa,to be tired/to be weak
+ukudinwa yini na,to be tired of anything
+ubuthongo,sleepiness
+ukulala ubuthongo,to sleep soundly
+ukuphelelwa ubuthongo,to lack sleep/insomnia
+ukungalali,to not sleep/to have insomnia
+ukulala ubusuku bonke,to sleep all night
+ukuvuka ebusuku,to wake up at night
+ukuphaphama,to wake up
+ukukrazula,to itch
+ukuluma,to itch/to bite
+ukukrazulwa,to be itchy
+ukubamba lapho kuhlaba khona,to scratch where it itches
+isikhumba,skin
+izikhumba,skins
+ukuvuvukala kwesikhumba,skin rash
+isigquma,rash/pimple
+amaqhubu,rash/bumps
+ukuvuvuka,to swell up
+ukuvuvukala,to become swollen
+isivuvukalo,swelling
+ukuvuvuka kobuso,face swelling
+ukuvuvuka kwezinyawo,feet swelling
+ukuvuvuka kwezandla,hand swelling
+umdlavuza,herpes/cold sore
+isilephe,leprosy
+ugawundlebe,ear infection
+ukubuhlungu izindlebe,ears hurting
+ukuphela kokuzwa,to be deaf/to lose hearing
+isithulu,deaf person
+ukuva kancane,to hear poorly
+ukuva kahle,to hear well
+ukuva,to hear
+ukuba namehlo amabi,to have poor eyesight
+ukuba namehlo amahle,to have good eyesight
+ukungaboni kahle,to not see well
+ukubona kufihlakele,to have blurred vision
+isipoki,blindness
+isiphofu,blind person
+ukuba yisiphofu,to be blind
+ukuphela kokubona,to lose sight
+ukubuhlungu amehlo,eyes hurting
+ukuphuma kwethusi emehlweni,discharge from eyes
+ithusi,discharge/pus
+ukuvutha kwamehlo,eye inflammation
+ukuvuvuka kwamehlo,eye swelling
+ukubomvu kwamehlo,red eyes
+ukuphuma kwamanzi emehlweni,watery eyes
+amehlo amanzi,watery eyes
+ukukhala kwamehlo,eyes tearing/crying
+ukuphazamiseka kombono,vision disturbance
+ukubona okubili,to see double
+ukuzwa kahle,to feel well
+ukuzwa buhlungu,to feel pain
+ukuzwa njani,how do you feel
+ngizwa kanjani,how do I feel
+ukuzwa umdlavuza,to feel tingling
+ukuzwa ukugulela,to feel numbness
+ukugulela,numbness/to be numb
+ukuva ukuthi,to feel that
+ukugula nini,when did you get sick
+ukuqala nini,when did it start
+sekunesikhathi esingakanani,how long has it been
+selokhu nini,since when
+kusukela nini,from when
+kungakanani manje,how long now
+ukukhathazwa yini,what is bothering you
+yini enkinga,what is the problem
+uphethwe yini,what is wrong with you
+ubani okwenzeke kuye,who is affected
+uphi umzimba obuhlungu,where on the body does it hurt
+buhlungu kangakanani,how much does it hurt
+buhlungu kakhulu,it hurts a lot
+buhlungu kancane,it hurts a little
+akubuhlungu kakhulu,it doesn't hurt much
+ukubuhlungu kakhulu,severe pain
+ukubuhlungu kancane,mild pain
+ukwehla nokhuphuka kobuhlungu,pain comes and goes
+ubuhlungu buhlala,constant pain
+ubuhlungu buqubuka,sudden pain
+ubuhlungu bungaphansi,pain is less
+ubuhlungu benyuka,pain is increasing
+ukuqala ukuzwa,to start feeling
+ukuqhubeka nokuzwa,to continue feeling
+ukuthola isifo,to catch a disease
+ukuthola umkhuhlane,to catch flu/cold
+ukuthola ithandu,to catch cold/flu
+ithandu,flu/cold
+ukuthola i-AIDS,to get AIDS
+i-AIDS,AIDS
+ukuthola iTB,to get TB
+iTB,tuberculosis
+isifo sobhubhane,epidemic disease
+ubhubhane,epidemic/pandemic
+ukusuleleka,to be infected/to be contagious
+isifo esisulelekayo,contagious disease
+ukusulelana,to infect each other
+ukusulela,to infect/to transmit
+ukusulelwa,to be infected by
+ukuthelelana,to transmit to each other
+ukuzivikelа,to protect oneself
+ukuvikela esifo,to prevent disease
+isivikelо,protection/prevention
+umjovo,vaccination/injection
+imijovo,vaccinations/injections
+ukujova,to vaccinate/to inject
+ukujotshwa,to be vaccinated
+ukuthola umjovo,to get a vaccination
+ukujova umntwana,to vaccinate a child
+inaliti,needle/injection
+ukufaka inaliti,to give an injection
+ukubhoboza ngenalidі,to inject with needle
+ipilisi,pill/tablet
+amapilisi,pills/tablets
+ukuphuza ipilisi,to take a pill
+ukuthatha amapilisi,to take pills
+isihlungu,painkiller
+izihlungu,painkillers
+ipilisi yesihlungu,pain pill
+ukuphuza isihlungu,to take painkiller
+ukuthatha imithi,to take medications
+umuthi ophuzwayo,liquid medicine
+umuthi ophuziwe,medicine that is drunk
+umuthi ofakwa esikhumba,topical medicine/ointment
+umuthi wokuqeda ubuhlungu,pain relief medicine
+umuthi wokuhlanza,laxative
+umuthi wokucisha,medicine to stop (bleeding etc)
+umuthi wokuphulisa,medicine to break down/dissolve
+ukusebenzisa imithi,to use medicines
+ukuphuzisa umuthi,to give medicine
+ukunikeza imithi,to give medicines
+ukuthatha imithi ngesikhathi,to take medicine on time
+ukuthi ngikwenza njani,how should I do it
+kumele ngikwenze kanjani,how should I do it
+kumele ngikwenze kangaki,how often should I do it
+kumele ngiphuze kangaki,how often should I drink it
+ngiphuze kaningi kangakanani,how many times should I drink
+kanye ngelanga,once a day
+kabili ngelanga,twice a day
+kathathu ngelanga,three times a day
+kusuka ekuseni kuya kusihlwa,from morning to evening
+ekuseni nasekuseni,every morning
+ntambama nasontambama,every afternoon
+ebusuku nasebusuku,every night
+ngemva kokudla,after eating
+ngaphambi kokudla,before eating
+phakathi kokudla,during eating
+ngaphandle kokudla,without food
+ngokudla,with food
+ukudla lokuthola amandla,food to gain strength
+ukudla okunempilo,healthy food
+ukudla okungenampilo,unhealthy food
+ukudla kancane,to eat little
+ukudla kakhulu,to eat a lot
+ukudla okuningi,much food
+ukudla okulutshwane,little food
+ukungalambanga,to not be hungry
+ukulamba kakhulu,to be very hungry
+ukufuna ukudla,to want food
+ukuphelelwa ukufuna ukudla,to lose appetite
+ukuphelelwa yilanga,to lose appetite
+ukungafuni ukudla,to not want food
+ukudla kwakho,your food/your eating
+ukudla kwami,my food/my eating
+isidlo,meal
+izidlo,meals
+isidlo sakusasa,breakfast
+isidlo sasemini,lunch
+isidlo santambama,supper/dinner
+ukudla izidlo,to eat meals
+ukweqa isidlo,to skip a meal
+ukungadli,to not eat
+ukudla nje,to just eat
+izisu,stomachs
+ukubuhlungu isisu,stomach hurting
+ukuqaqamba kwesisu,stomach cramps
+ukuvimba kwesisu,stomach bloating
+ukuvuvuka kwesisu,stomach swelling
+ukuphuma kwesisu,protruding stomach
+isisu esikhulu,big stomach
+isisu esincane,small stomach
+ukuba nesisu,to have a stomach/to be pregnant
+ukuzithwala,to be pregnant
+isisu somitho,pregnancy
+umithiso,pregnancy
+ukumitha izinyanga ezingaki,to be pregnant for how many months
+inyanga yokuqala,first month
+inyanga yesibili,second month
+inyanga yesithathu,third month
+inyanga yesine,fourth month
+inyanga yesihlanu,fifth month
+inyanga yesithupha,sixth month
+inyanga yesikhombisa,seventh month
+inyanga yesishiyagalombili,eighth month
+inyanga yesishiyagalolunye,ninth month
+ukubeletha kahle,to give birth well/normal delivery
+ukubeletha nzima,to have difficult delivery
+ukubeletha ngokwemvelo,to give birth naturally
+ukubeletha ngokoqhaqho,to deliver by cesarean
+ukoqhaqho,cesarean section
+ukusikwa kwesisu,abdominal surgery
+ukuqhaqha,to cut open (surgery)
+ukusikwa inyama,to have flesh cut
+umsebenzi wokuqhaqha,surgery/operation
+ukwenzeka komsebenzi,having an operation
+ukufaka konke,to admit (to hospital)
+ukungena esibhedlela,to enter hospital
+ukuhlala esibhedlela,to stay in hospital
+ukuphuma esibhedlela,to leave hospital
+ukuhlala umbhede,to stay in bed
+umbhede wesibhedlela,hospital bed
+ukuba sembhedeni,to be in bed/to be bedridden
+ukuvuka embhedeni,to get out of bed
+ukuhambа,to walk/to be able to move
+ukungakwazi ukuhamba,to not be able to walk
+isiqhwala,disabled person
+ukuba yisiqhwala,to be disabled
+ukuqhwalelа,to be paralyzed
+ukuqhwaleka,to become paralyzed
+ukulinyazwa,to be wounded
+isilonda,wound/sore
+izilonda,wounds/sores
+isilonda esibuhlungu,painful wound
+isilonda esivuthayo,burning wound
+ukuvala isilonda,to close a wound
+ukubopha isilonda,to bandage a wound
+isiphandlo,bandage
+iziphandlo,bandages
+ukubopha ngesiphandlo,to bandage
+ukuhlanza isilonda,to clean a wound
+ukufaka umuthi esilondeni,to apply medicine to wound
+ukuphola,to heal/to get better
+ukuphola kancane,to heal slowly
+ukuphola ngokushesha,to heal quickly
+ukuba ngcono,to be better
+ukuba kangcono,to be much better
+ukungabi ngcono,to not be better
+ukungcono kancane,to be slightly better
+ukungcono kakhulu,to be much better
+ukuphola kahle,to recover well
+ukubuya ezweni,to recover/to get better
+ukuzizwa ungcono,to feel better
+ukuzizwa umubi,to feel worse
+ukubi kakhulu,to be much worse
+ukuba mubi,to be worse
+ukugula ngokwengeziwe,to get sicker
+ukuphela kwesisu,to have stomach ulcer
+insukumba,ulcer
+isisu esibuhlungu,painful stomach
+ukuvuvuka kwezitho zangasese,swollen private parts
+izitho zangasese,private parts/genitals
+isitho sangasese,private part/genital
+ubufebe,sexually transmitted infection
+isifo sobufebe,STI/STD
+ukuthola isifo ngokobulili,to get sexually transmitted disease
+ukobulili,sexuality/sexual relations
+ubudlelwano,relationship/sexual relations
+ukuba nobudlelwano,to have relations/to have sex
+ukulala nobani,to sleep with someone
+ukugcagca,to have sexual intercourse
+ukudlwengulwa,to be raped
+isigqila,rape victim
+ukudlwengula,to rape
+ukuphathwa ngodlame,to be treated with violence
+udlame,violence/force
+ukusebenzisa amandla,to use force
+ukuphoqwa,to be forced
+ukuphoqa,to force
+ukuziphatha ngendlela engafanele,to behave inappropriately
+ukuphathana,to touch each other
+ukuthintwa,to be touched
+ukuthinta,to touch
+ukuxwayisa,to warn
+isixwayiso,warning
+ukuxwayiswa,to be warned
+ukulandela umyalelo,to follow instruction
+kumele ulandele imiyalelo,you must follow instructions
+kumele uthathe imithi,you must take medicine
+kumele uhlale umbhede,you must stay in bed
+kumele uphumule,you must rest
+kumele ungasebenzi,you must not work
+kumele ungaphuzi utshwala,you must not drink alcohol
+kumele ungabhemi,you must not smoke
+kumele udle kahle,you must eat well
+kumele uphuze amanzi amaningi,you must drink plenty of water
+amanzi amaningi,plenty of water/lots of water
+ukungaphuzi amanzi anele,to not drink enough water
+ukoma kakhulu,to be very dehydrated
+ukudinga amanzi,to need water
+ukuphuzisa amanzi,to give water
+ukubuya ngoLwesibili,to come back on Tuesday
+ukubuya ngesonto elizayo,to come back next week
+ukubuya emva kwamaviki amabili,to come back after two weeks
+ukubuya emva kwenyanga,to come back after a month
+ukuza kabusha,to come again
+ukuqhubeka nokwelatshwa,to continue being treated
+ukwelatshwa,to be treated
+ukuqhubeka ngemithi,to continue with medicine
+ukungayeki imithi,to not stop medicine
+yeka imithi,stop medicine
+ungahamba,you can go
+ulungile manje,you are fine now
+awulungile,you are not fine
+usezohamba,you will go
+kumele uhlale,you must stay
+yima lapha,wait here
+hlala phansi,sit down
+vuka,stand up/get up
+khuluma,speak
+yima khona,stop there
+buza,ask
+vula umlomo,open mouth
+vala umlomo,close mouth
+donsa umoya,breathe in
+khipha umoya,breathe out
+khombisa lapho kubuhlungu,show where it hurts
+ngithinte lapho kubuhlungu,touch where it hurts
+angibonakalisi,show me

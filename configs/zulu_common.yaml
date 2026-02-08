@@ -1,0 +1,29 @@
+key: zulu_common
+deck_name: Zulu Common Words
+frequency_dir: frequency_lists/zulu
+
+ai_provider: anthropic
+model: claude-haiku-4-5-20251001
+
+batch_size: 200
+batch_check_interval: 10
+
+rate_limit_delay: 1.0
+max_retries: 3
+use_batch_api: true
+
+audio_concurrency: 16
+
+tts:
+  enabled: true
+  azure:
+    male_voice: zu-ZA-ThembaNeural
+    female_voice: zu-ZA-ThandoNeural
+
+enhancement_fields:
+  romanization: true
+  pronunciation_ipa: true
+  example_sentences: true
+  etymology: false
+  additional_meanings: true
+  part_of_speech: true

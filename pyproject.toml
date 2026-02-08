@@ -1,0 +1,19 @@
+[project]
+name = "language-flashcard-generator"
+version = "0.1.0"
+description = "Generate audio files from text using Google TTS"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=0.79.0",
+    "azure-cognitiveservices-speech>=1.48.1",
+    "azure-identity>=1.25.1",
+    "gtts>=2.5.4",
+    "httpx>=0.28.1",
+    "pydantic>=2.12.5",
+    "python-dotenv>=1.2.1",
+    "pyyaml>=6.0.3",
+    "rich>=14.3.2",
+    "tqdm>=4.67.3",
+    "typer>=0.21.1",
+]
